@@ -60,7 +60,7 @@ U dev režimu jezik se bira sa `?lang=en` ili `?lang=sr-Cyrl`.
 | [src/i18n.ts](src/i18n.ts) | reči |
 | `src/*.test.ts` | vitest testovi; `net.test.ts` igra sobu sa više strana u jednom procesu |
 | [src/dev-tools.ts](src/dev-tools.ts), [src/dev-theme.css](src/dev-theme.css) | samo za dev: jezik, bot i `window.sugaDebug()` |
-| [src/potok.ts](src/potok.ts), [src/potok-dev.ts](src/potok-dev.ts), [vite.config.ts](vite.config.ts) | iz šablona (potok-vite 99bf504), bez izmena |
+| [src/potok.ts](src/potok.ts), [src/potok-dev.ts](src/potok-dev.ts), [vite.config.ts](vite.config.ts) | iz šablona (potok-vite ddf572f), bez izmena |
 
 ## Licenca
 
