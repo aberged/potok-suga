@@ -1,6 +1,6 @@
 # potok šuga
 
-Šuga za članove grupe koji su tu: primer igre na **uživo sobi** Potok aplikacije. Napravljena je po šablonu [potok-vite](https://github.com/aberged/potok-vite/tree/align-alt-descriptions): Vite, TypeScript, Tailwind, daisyUI sa prefiksom `d-` i lit-html.
+Šuga za članove grupe koji su tu: primer igre na **uživo sobi** Potok aplikacije. Napravljena je po šablonu [potok-vite](https://github.com/aberged/potok-vite): Vite, TypeScript, Tailwind, daisyUI sa prefiksom `d-` i lit-html.
 
 Svi koji imaju igru otvorenu su krugovi sa svojom slikom u areni. Jedan je šuga, u crvenom krugu, i dodirom je prenosi na drugog. Ko je upravo postao šuga stoji sekund i po, pa onaj drugi stigne da pobegne. Runda traje minut, a pobeđuje ko je najkraće bio šuga.
 
